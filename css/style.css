@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --rosa-claro: #f766a2;
+    --branco: #FFFFFF;
+    --ouro: #D4AF37;
+    --marrom: #5D4037;
+
+    --font-principal: 'Overpass', sans-serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-principal);
+}
+
+body {
+    background-color: var(--rosa-claro);
+    color: var(--marrom);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3 {
+    color: var(--ouro);
+}
+
+a {
+    text-decoration: none;
+    color: var(--marrom);
+}
+
+.btn {
+    display: fixed;
+    background-color: var(--ouro);
+    color: var(--marrom);
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--marrom);
+    color: var(--ouro);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--branco);
+    padding: 0px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    width: 100;
+    z-index: 1000;
+}
+
+.main-content {
+    position: relative;
+    z-index: 1;
+}
+
+.logo h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    justify-content: center
+}
+
+.logo p {
+    font-style: italic;
+    color: var(--marrom);
+    
+}
+
+
+.logo {
+  display: block; 
+  margin: 1 auto; 
+  max-width: 150px;
+  height: auto;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--ouro);
+}
+
+.menu-mobile {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(rgba(255, 214, 231, 0.8), rgba(255, 214, 231, 0.8)), url('../images/sorvete-hero.jpg');
+    background-size: cover;
+    padding-top: 100px;
+    height: calc(100vh - 100px);
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--marrom);
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+}
+
+
+.sabores {
+    padding: 60px 0;
+    background-color: var(--branco);
+}
+
+.sabores h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.sabores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.sabor {
+    background-color: var(--rosa-claro);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.sabor:hover {
+    transform: translateY(-10px);
+}
+
+.sabor img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.sabor h3 {
+    margin-bottom: 10px;
+}
+
+
+.depoimentos {
+    padding: 60px 0;
+    background-color: var(--rosa-claro);
+}
+
+.depoimentos h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.depoimento {
+    display: flex;
+    align-items: center;
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.depoimento img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 30px;
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+cite {
+    font-weight: bold;
+    font-style: normal;
+}
+
+
+.sobre {
+    padding: 60px 0;
+    background-color: var(--branco);
+}
+
+.sobre h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+.sobre p {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+
+.contato {
+    padding: 60px 0;
+    background-color: var(--rosa-claro);
+}
+
+.contato h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.contato-info {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.contato-info p {
+    margin-bottom: 15px;
+}
+
+.social {
+    margin-top: 20px;
+}
+
+.social a {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    color: var(--marrom);
+    transition: color 0.3s ease;
+}
+
+.social a:hover {
+    color: var(--ouro);
+}
+
+
+footer {
+    background-color: var(--marrom);
+    color: var(--branco);
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+@media (max-width: 992px) {
+    .sabores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .depoimento {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .depoimento img {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    body{
+        padding-top: 80px; 
+        height: calc(100vh - 80px);
+    }
+    .menu-mobile {
+        display: block;
+    }
+    
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: var(--branco);
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+    
+    nav ul.show {
+        display: flex;
+    }
+    
+    nav ul li {
+        margin: 10px 0;
+    }
+    
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .sabores-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .logo h1 {
+        font-size: 2rem;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+}
